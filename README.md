@@ -12,7 +12,3 @@
 - **[remotion-promo-studio](https://github.com/Archiewarious/remotion-promo-studio)** — конвеєр промо-відео під керуванням Claude Code. TypeScript, Remotion.
 - **[obs-donation-heart](https://github.com/Archiewarious/obs-donation-heart)** — донат-віджет для OBS на DonationAlerts.
 - **[VirtualDesktopSwitcher](https://github.com/Archiewarious/VirtualDesktopSwitcher)** — швидке перемикання віртуальних столів Windows. AutoHotkey.
-
-## Контакти
-
-Telegram: [@archiewarious](https://t.me/archiewarious)
