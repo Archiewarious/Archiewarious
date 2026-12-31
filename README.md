@@ -2,7 +2,7 @@
 
 I build AI agents, Telegram bots and internal tools that people use every day. I write code with Claude Code: I design the logic and the data, test the result and answer for it in production.
 
-At work I am the main developer of an internal system for an Amazon seller in 10+ countries. It replaced manual Excel reports and has an AI assistant and an MCP server inside. That code is private, my own projects are open.
+At work I build internal tools for an Amazon seller. That code is private.
 
 ## Projects
 
